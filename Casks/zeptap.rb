@@ -1,6 +1,6 @@
 cask "zeptap" do
-  version "0.6.0"
-  sha256 "2e9199a2ef2fe4026813308ef197537c3fb8c835ef877f9700700bf4635fc9fb"
+  version "0.7.6"
+  sha256 "521018ad471c0efe01f4023bee60dee9fe46d9441eeff200582dcd7defa99c94"
 
   url "https://github.com/Zeptap/releases/releases/download/v#{version}/Zeptap-#{version}.dmg"
   name "Zeptap"
@@ -16,8 +16,8 @@ cask "zeptap" do
   depends_on macos: :sonoma
 
   app "Zeptap.app"
-  # `zeptap --stdio` is the MCP server over stdio, for clients that only launch stdio servers.
-  binary "#{appdir}/Zeptap.app/Contents/MacOS/Zeptap", target: "zeptap"
+  # The `zeptap` command line tool (`zeptap --help`); `zeptap mcp` (or `--stdio`) is the MCP server over stdio.
+  binary "#{appdir}/Zeptap.app/Contents/Helpers/zeptap"
 
   zap trash: [
     "~/Library/Application Support/Zeptap",
