@@ -1,6 +1,6 @@
 cask "zeptap" do
-  version "0.7.6"
-  sha256 "521018ad471c0efe01f4023bee60dee9fe46d9441eeff200582dcd7defa99c94"
+  version "0.7.7"
+  sha256 "a33d6fd86e274f078467120c2dcf769813583c1ba90af7989ce16fb273ba873c"
 
   url "https://github.com/Zeptap/releases/releases/download/v#{version}/Zeptap-#{version}.dmg"
   name "Zeptap"
